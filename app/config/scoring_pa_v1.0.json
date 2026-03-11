@@ -1,0 +1,106 @@
+{
+  "assessment_type": "PA",
+  "dimensions": {
+    "PA_D1": {
+      "title": "Process & Governance Readiness",
+      "questions": [
+        "PA_01",
+        "PA_02",
+        "PA_07"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Prozessbasis und Governance etablieren.",
+        "L2": "Standardisieren und stabilisieren: Auswahl- und Governancekriterien vereinheitlichen.",
+        "L3": "Integrieren und skalieren: Governance in den Betrieb verankern.",
+        "L4": "Optimieren: kontinuierliche Governance-Verbesserung etablieren."
+      }
+    },
+    "PA_D2": {
+      "title": "Delivery & Risk Control",
+      "questions": [
+        "PA_03",
+        "PA_04",
+        "PA_05",
+        "PA_06"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Delivery-, Test- und Kontrollstandards definieren.",
+        "L2": "Standardisieren und stabilisieren: technische und regulatorische Risiken systematisch absichern.",
+        "L3": "Integrieren und skalieren: Delivery-Prozesse wiederverwendbar ausbauen.",
+        "L4": "Optimieren: Betrieb und Risiken proaktiv steuern."
+      }
+    },
+    "PA_D3": {
+      "title": "Scaling & End-to-End Integration",
+      "questions": [
+        "PA_08",
+        "COUP_02",
+        "COUP_03",
+        "COUP_04"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Skalierungs- und E2E-Verantwortung klären.",
+        "L2": "Standardisieren und stabilisieren: Trigger, Ownership und Wirkungsmessung etablieren.",
+        "L3": "Integrieren und skalieren: End-to-End-Integration systematisch ausbauen.",
+        "L4": "Optimieren: Wirkungsmessung und Skalierung kontinuierlich verbessern."
+      }
+    }
+  },
+  "question_scoring": {
+    "PA_01": {
+      "type": "scale_to_100"
+    },
+    "PA_02": {
+      "type": "scale_to_100"
+    },
+    "PA_03": {
+      "type": "scale_to_100"
+    },
+    "PA_04": {
+      "type": "scale_to_100"
+    },
+    "PA_05": {
+      "type": "scale_to_100"
+    },
+    "PA_06": {
+      "type": "scale_to_100"
+    },
+    "PA_07": {
+      "type": "scale_to_100"
+    },
+    "PA_08": {
+      "type": "scale_to_100"
+    },
+    "COUP_02": {
+      "type": "scale_to_100"
+    },
+    "COUP_03": {
+      "type": "scale_to_100"
+    },
+    "COUP_04": {
+      "type": "scale_to_100"
+    }
+  },
+  "maturity_thresholds": [
+    {
+      "max": 24.99,
+      "level": 1,
+      "label": "L1"
+    },
+    {
+      "max": 49.99,
+      "level": 2,
+      "label": "L2"
+    },
+    {
+      "max": 74.99,
+      "level": 3,
+      "label": "L3"
+    },
+    {
+      "max": 100.0,
+      "level": 4,
+      "label": "L4"
+    }
+  ]
+}

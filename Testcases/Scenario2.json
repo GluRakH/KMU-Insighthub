@@ -1,0 +1,11 @@
+{
+  "CTX_01": 4, "CTX_02": 4, "CTX_03": 4, "CTX_04": 3, "CTX_05": 3, "CTX_06": 3, "CTX_07": 4,
+  "DA_01": 4, "DA_02": 4, "DA_03": 4, "DA_04": 4, "DA_05": 4, "DA_06": 4, "DA_07": 4, "DA_08": 3, "DA_09": 3, "DA_10": 4, "DA_11": 3, "DA_12": 3,
+  "PA_01": 2, "PA_02": 2, "PA_03": 1, "PA_04": 2, "PA_05": 2, "PA_06": 1, "PA_07": 1, "PA_08": 1,
+  "COUP_01": 3, "COUP_02": 3, "COUP_03": 3, "COUP_04": 3,
+  "SYN_01": "Zeit-/Durchlaufzeitreduktion",
+  "SYN_02": "IT-Kapazität begrenzt",
+  "SYN_03": ["Ausführung/Automatisierung von Prozessschritten", "Reporting/Monitoring"],
+  "SYN_04": ["Ticket-/Service-System", "CRM", "Data Warehouse / Data Lake"],
+  "SYN_05": "Konkrete Umsetzungsroadmap (Schritte)"
+}

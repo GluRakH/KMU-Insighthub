@@ -1,0 +1,11 @@
+{
+  "CTX_01": 3, "CTX_02": 2, "CTX_03": 2, "CTX_04": 2, "CTX_05": 4, "CTX_06": 3, "CTX_07": 3,
+  "DA_01": 2, "DA_02": 2, "DA_03": 2, "DA_04": 2, "DA_05": 3, "DA_06": 2, "DA_07": 3, "DA_08": 2, "DA_09": 2, "DA_10": 2, "DA_11": 2, "DA_12": 2,
+  "PA_01": 2, "PA_02": 2, "PA_03": 2, "PA_04": 2, "PA_05": 2, "PA_06": 2, "PA_07": 2, "PA_08": 2,
+  "COUP_01": 2, "COUP_02": 2, "COUP_03": 2, "COUP_04": 2,
+  "SYN_01": "Compliance/Risikoreduktion",
+  "SYN_02": "Zeitdruck/kurzer Zeithorizont",
+  "SYN_03": ["Reporting/Monitoring", "End-to-End Orchestrierung (Insight → Action)"],
+  "SYN_04": ["ERP", "DMS/ECM", "RPA-Plattform / Workflow-Tool"],
+  "SYN_05": "Risiko-/Machbarkeitsbewertung"
+}

@@ -1,0 +1,11 @@
+{
+  "CTX_01": 2, "CTX_02": 2, "CTX_03": 2, "CTX_04": 2, "CTX_05": 3, "CTX_06": 2, "CTX_07": 2,
+  "DA_01": 1, "DA_02": 1, "DA_03": 1, "DA_04": 1, "DA_05": 2, "DA_06": 2, "DA_07": 2, "DA_08": 1, "DA_09": 1, "DA_10": 2, "DA_11": 2, "DA_12": 2,
+  "PA_01": 3, "PA_02": 3, "PA_03": 2, "PA_04": 3, "PA_05": 3, "PA_06": 2, "PA_07": 2, "PA_08": 2,
+  "COUP_01": 2, "COUP_02": 2, "COUP_03": 2, "COUP_04": 2,
+  "SYN_01": "Transparenz/Steuerbarkeit",
+  "SYN_02": "Datenlage unklar/heterogen",
+  "SYN_03": ["Reporting/Monitoring", "Ursachenanalyse"],
+  "SYN_04": ["CRM", "ERP", "Keine klare zentrale Datenplattform"],
+  "SYN_05": "Nachvollziehbare Begründung (Transparenz)"
+}

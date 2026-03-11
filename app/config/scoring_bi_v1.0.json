@@ -1,0 +1,114 @@
+{
+  "assessment_type": "BI",
+  "dimensions": {
+    "BI_D1": {
+      "title": "Data Governance & Quality",
+      "questions": [
+        "DA_01",
+        "DA_02",
+        "DA_03",
+        "DA_04"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Data Ownership und Datenqualitätsgrundlagen priorisieren.",
+        "L2": "Standardisieren und stabilisieren: Begriffe, Qualitätsregeln und Lineage konsolidieren.",
+        "L3": "Integrieren und skalieren: Governance in operative Routinen überführen.",
+        "L4": "Optimieren: kontinuierliches Qualitätsmonitoring und Wertsteuerung ausbauen."
+      }
+    },
+    "BI_D2": {
+      "title": "Data Platform & Delivery",
+      "questions": [
+        "DA_05",
+        "DA_06",
+        "DA_07",
+        "DA_08"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Zielarchitektur und Zugriffsgrundlagen aufbauen.",
+        "L2": "Standardisieren und stabilisieren: Pipelines und Zugriffskontrollen vereinheitlichen.",
+        "L3": "Integrieren und skalieren: Delivery-Standards und Self-Service skalieren.",
+        "L4": "Optimieren: Plattformbetrieb datengetrieben verbessern."
+      }
+    },
+    "BI_D3": {
+      "title": "Analytics Operating Model",
+      "questions": [
+        "DA_09",
+        "DA_10",
+        "DA_11",
+        "DA_12",
+        "COUP_01"
+      ],
+      "finding_templates": {
+        "L1": "Fundament schaffen: Analytics in Entscheidungen verankern und Rollen klären.",
+        "L2": "Standardisieren und stabilisieren: Reporting-Standards und Demand-Prozesse etablieren.",
+        "L3": "Integrieren und skalieren: Analytics-Wirkung systematisch in Prozesse überführen.",
+        "L4": "Optimieren: datengetriebene Steuerung kontinuierlich verbessern."
+      }
+    }
+  },
+  "question_scoring": {
+    "DA_01": {
+      "type": "scale_to_100"
+    },
+    "DA_02": {
+      "type": "scale_to_100"
+    },
+    "DA_03": {
+      "type": "scale_to_100"
+    },
+    "DA_04": {
+      "type": "scale_to_100"
+    },
+    "DA_05": {
+      "type": "scale_to_100"
+    },
+    "DA_06": {
+      "type": "scale_to_100"
+    },
+    "DA_07": {
+      "type": "scale_to_100"
+    },
+    "DA_08": {
+      "type": "scale_to_100"
+    },
+    "DA_09": {
+      "type": "scale_to_100"
+    },
+    "DA_10": {
+      "type": "scale_to_100"
+    },
+    "DA_11": {
+      "type": "scale_to_100"
+    },
+    "DA_12": {
+      "type": "scale_to_100"
+    },
+    "COUP_01": {
+      "type": "scale_to_100"
+    }
+  },
+  "maturity_thresholds": [
+    {
+      "max": 24.99,
+      "level": 1,
+      "label": "L1"
+    },
+    {
+      "max": 49.99,
+      "level": 2,
+      "label": "L2"
+    },
+    {
+      "max": 74.99,
+      "level": 3,
+      "label": "L3"
+    },
+    {
+      "max": 100.0,
+      "level": 4,
+      "label": "L4"
+    }
+  ]
+}
